@@ -1,0 +1,23 @@
+# Each item: scene id, caption text (shown), spoken text (for TTS), pause after (s)
+SEG = [
+ ("hook",  "Um marshmallow. Quinze minutos.", "Um marshmallow. Quinze minutos.", 0.15),
+ ("hook",  "E uma criança sozinha numa sala.", "E uma criança, sozinha numa sala.", 0.15),
+ ("hook",  "Esse teste parecia prever o futuro.", "Esse teste parecia prever o futuro.", 0.35),
+ ("lab",   "Nos anos 60, em Stanford, o psicólogo Walter Mischel fez uma proposta:", "Nos anos sessenta, em Stánford, o psicólogo Valter Míchel fez uma proposta:", 0.1),
+ ("lab",   "coma o marshmallow agora…", "coma o marshmallow agora…", 0.1),
+ ("lab",   "ou espere, e ganhe dois.", "ou espere, e ganhe dois.", 0.35),
+ ("kids",  "Algumas crianças comeram em segundos.", "Algumas crianças comeram em segundos.", 0.1),
+ ("kids",  "Outras cobriram os olhos, viraram de costas…", "Outras cobriram os olhos, viraram de costas…", 0.05),
+ ("kids",  "e esperaram.", "e esperaram.", 0.35),
+ ("grow",  "Anos depois, quem esperou tinha, em média, notas melhores.", "Anos depois, quem esperou tinha, em média, notas melhores.", 0.15),
+ ("grow",  "Conclusão: autocontrole seria o segredo do sucesso.", "Conclusão: autocontrole seria o segredo do sucesso.", 0.4),
+ ("twist", "Mas em 2012, pesquisadores refizeram o teste…", "Mas em dois mil e doze, pesquisadores refizeram o teste…", 0.1),
+ ("twist", "e antes, metade das crianças recebeu uma promessa quebrada.", "e antes, metade das crianças recebeu uma promessa quebrada.", 0.35),
+ ("bars",  "Essas esperaram só 3 minutos.", "Essas esperaram só três minutos.", 0.1),
+ ("bars",  "As outras, 12.", "As outras, doze.", 0.4),
+ ("trust", "Não era só força de vontade. Era confiança.", "Não era só força de vontade. Era confiança.", 0.2),
+ ("trust", "Ninguém espera por algo que não acredita que vai chegar.", "Ninguém espera por algo que não acredita que vai chegar.", 0.4),
+ ("end",   "Se você vive desistindo, talvez o problema não seja você…", "Se você vive desistindo, talvez o problema não seja você…", 0.1),
+ ("end",   "talvez seja não acreditar que vale a pena esperar.", "talvez seja não acreditar que vale a pena esperar.", 0.45),
+ ("cta",   "E você: comeria ou esperaria? Comenta aí.", "E você? Comeria, ou esperaria? Comenta aí.", 0.9),
+]
