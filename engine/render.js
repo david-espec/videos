@@ -10,7 +10,7 @@ const srv = http.createServer((req, res) => {
   const ext = path.extname(p);
   res.writeHead(200, { 'Content-Type': ext === '.js' ? 'text/javascript' : 'text/html' });
   fs.createReadStream(p).pipe(res);
-}).listen(8765);
+}).listen(+(process.env.PORT||8765));
 
 (async () => {
   const target = process.argv[2];
@@ -20,7 +20,7 @@ const srv = http.createServer((req, res) => {
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 }, deviceScaleFactor: 1 });
   page.on('console', m => console.log('[page]', m.text()));
   page.on('pageerror', e => console.log('[err]', e.message));
-  await page.goto(`http://localhost:8765/${page_}`);
+  await page.goto(`http://localhost:${process.env.PORT||8765}/${page_}`);
   await page.waitForFunction('window.READY === true && typeof window.renderFrame === "function"', null, { timeout: 60000 });
   if (target.startsWith('frames:')) {
     for (const t of target.slice(7).split(',')) {
