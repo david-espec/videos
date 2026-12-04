@@ -1,0 +1,16 @@
+SEG = [
+ ("hook", "Você não é preguiçoso. Você só procrastina do jeito errado.", "Você não é preguiçoso. Você só tá lutando contra a procrastinação do jeito errado.", 0.15),
+ ("hook", "Errado contra certo. Vamos lá.", "Errado contra certo. Vamos lá.", 0.4),
+ ("r1", "Errado: esperar a motivação aparecer.", "Errado: esperar a motivação aparecer.", 0.15),
+ ("r1", "Certo: a regra dos 2 minutos.", "Certo: a regra dos dois minutos.", 0.1),
+ ("r1", "Comece só por 2 minutos. Começar é a parte mais difícil.", "Comece só por dois minutos. Começar é a parte mais difícil.", 0.45),
+ ("r2", "Errado: estudar com o celular do lado.", "Errado: estudar com o celular do lado.", 0.15),
+ ("r2", "Certo: celular em outro cômodo.", "Certo: celular em outro cômodo.", 0.1),
+ ("r2", "Estudos mostram que só ter ele por perto já tira sua atenção.", "Estudos mostram que só ter ele por perto já tira sua atenção.", 0.45),
+ ("r3", "Errado: maratona de 4 horas sem pausa.", "Errado: maratona de quatro horas sem pausa.", 0.15),
+ ("r3", "Certo: blocos de 25 minutos com 5 de pausa.", "Certo: blocos de vinte e cinco minutos, com cinco de pausa.", 0.1),
+ ("r3", "É a técnica Pomodoro. Foco curto rende mais.", "É a técnica Pomodoro. Foco curto rende mais.", 0.45),
+ ("r4", "Errado: uma tarefa gigante tipo fazer o TCC.", "Errado: uma tarefa gigante, tipo: fazer o TCC.", 0.15),
+ ("r4", "Certo: peça pro Claude quebrar em passos pequenos.", "Certo: peça pro Claude quebrar em passos pequenos.", 0.45),
+ ("cta", "Qual desses erros é o seu? Comenta aqui.", "Qual desses erros é o seu? Comenta aqui, e salva pra hoje.", 1.2),
+]
