@@ -1,0 +1,15 @@
+SEG = [
+ ("hook", "Você apertaria esse botão?", "Você apertaria esse botão?", 0.15),
+ ("hook", "Ele dá um choque de 450 volts.", "Ele dá um choque de quatrocentos e cinquenta volts.", 0.35),
+ ("setup", "Nos anos 60, o psicólogo Stanley Milgram fez esse teste.", "Nos anos sessenta, o psicólogo Stánlei Míugram fez esse teste.", 0.15),
+ ("setup", "O voluntário era o professor.", "O voluntário era o professor.", 0.1),
+ ("setup", "A cada erro do aluno, ele dava um choque mais forte.", "A cada erro do aluno, ele dava um choque mais forte.", 0.35),
+ ("secret", "O segredo: o aluno era um ator e os choques eram falsos.", "O segredo: o aluno era um ator, e os choques eram falsos.", 0.15),
+ ("secret", "Mas o voluntário não sabia.", "Mas o voluntário não sabia.", 0.35),
+ ("push", "O aluno batia na parede. Depois, silêncio.", "O aluno batia na parede. Depois, silêncio.", 0.25),
+ ("push", "Se o voluntário hesitava, escutava: o experimento exige que você continue.", "Se o voluntário hesitava, escutava: o experimento exige que você continue.", 0.35),
+ ("result", "Psiquiatras previram que apenas 1 em cada mil iria até o fim.", "Psiquiatras previram que apenas um em cada mil iria até o fim.", 0.2),
+ ("result", "Resultado: 65% foram até os 450 volts.", "Resultado: sessenta e cinco por cento foram até os quatrocentos e cinquenta volts.", 0.35),
+ ("why", "Não eram pessoas ruins. Era o poder da autoridade.", "Não eram pessoas ruins. Era o poder da autoridade.", 0.35),
+ ("cta", "E você, pararia ou continuaria? Comenta aqui.", "E você, pararia, ou continuaria? Comenta aqui.", 1.0),
+]
