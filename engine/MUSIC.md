@@ -1,0 +1,8 @@
+# Music
+Real tracks only (DAVID, 2026-12-07: no synthesized beeps/ambience).
+Sources reachable from the cloud (other music sites are blocked):
+- github.com/Sayshal/minstrel-packs-music-01 releases/latest/download/module.zip (Kevin MacLeod cinematic, .ogg in assets/audio/)
+- github.com/besquare0522/moobooth-music releases/download/v1/<id>.m4a (Kevin MacLeod, lighter tracks)
+License CC BY 4.0: put the credit line in the caption .txt.
+Mix with engine/remix_music.py (voice + ducked music; --pan8d for headphone videos).
+Used: 15 Ossuary 6 - Air (8D), 16 Interloper, 17 Crossing the Chasm (8D), 18 Hidden Agenda.
